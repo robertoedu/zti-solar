@@ -1,0 +1,16 @@
+/* App.css - Estilos globais do aplicativo */
+
+/* Reset básico para o container principal */
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/* Scroll suave entre seções */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Estilo geral do body já configurado no index.css */
+

@@ -1,0 +1,72 @@
+/* Support Section */
+.support {
+  padding: 6rem 0;
+  background-color: #FFFFFF;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.container.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1E4D3A;
+  margin: 0 0 2rem 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.2rem;
+  color: #333333;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Responsividade - Mobile */
+@media (max-width: 768px) {
+  .support {
+    padding: 4rem 0;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .icon {
+    font-size: 3rem;
+  }
+
+  .description {
+    font-size: 1rem;
+    text-align: justify;
+  }
+}

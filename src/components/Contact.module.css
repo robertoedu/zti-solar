@@ -1,0 +1,187 @@
+/* Contact Section */
+.contact {
+  padding: 6rem 0;
+  background-color: #FFFFFF;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+.container.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1E4D3A;
+  margin: 0 0 1rem 0;
+}
+
+.subtitle {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.2rem;
+  color: #333333;
+  margin: 0 0 3rem 0;
+}
+
+/* Cards de informação usando Flexbox */
+.contactInfo {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.infoCard {
+  flex: 1 1 300px;
+  max-width: 350px;
+  background-color: #F5F7F6;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.infoCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(46, 125, 50, 0.15);
+}
+
+.icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.infoCard h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1E4D3A;
+  margin: 0 0 0.75rem 0;
+}
+
+.infoCard p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1rem;
+  color: #333333;
+  margin: 0.25rem 0;
+}
+
+.infoCard a {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1rem;
+  color: #2E7D32;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.infoCard a:hover {
+  color: #1E4D3A;
+  text-decoration: underline;
+}
+
+/* Botões de CTA */
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.whatsappButton,
+.emailButton {
+  padding: 1.25rem 2.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.whatsappButton {
+  background-color: #2E7D32;
+  color: #FFFFFF;
+  box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+}
+
+.whatsappButton:hover {
+  background-color: #1E4D3A;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(46, 125, 50, 0.4);
+}
+
+.emailButton {
+  background-color: #F9A825;
+  color: #333333;
+  box-shadow: 0 4px 15px rgba(249, 168, 37, 0.3);
+}
+
+.emailButton:hover {
+  background-color: #f9b84c;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(249, 168, 37, 0.4);
+}
+
+/* Responsividade - Mobile */
+@media (max-width: 768px) {
+  .contact {
+    padding: 4rem 0;
+  }
+
+  .container {
+    padding: 0 1rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .contactInfo {
+    gap: 1.5rem;
+  }
+
+  .infoCard {
+    flex: 1 1 100%;
+    padding: 1.5rem;
+  }
+
+  .icon {
+    font-size: 2.5rem;
+  }
+
+  .infoCard h3 {
+    font-size: 1.2rem;
+  }
+
+  .ctaButtons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .whatsappButton,
+  .emailButton {
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    justify-content: center;
+  }
+}
